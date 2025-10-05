@@ -1,0 +1,15 @@
+﻿# Node
+node_modules
+npm-debug.log
+yarn-error.log
+.env
+/dist
+.DS_Store
+
+# Local envs
+client/.env
+server/.env
+
+# OS / Editor
+Thumbs.db
+.vscode
